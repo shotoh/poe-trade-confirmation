@@ -6,7 +6,7 @@
   "content_scripts": [
     {
       "matches": ["https://www.pathofexile.com/trade"],
-      "js": ["confirmation.ts"],
+      "js": ["dist/confirmation.ts"],
       "run_at": "document_start",
       "world": "MAIN"
     }
