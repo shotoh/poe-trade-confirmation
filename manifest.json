@@ -5,7 +5,7 @@
   "manifest_version": 3,
   "content_scripts": [
     {
-      "matches": ["https://www.pathofexile.com/trade"],
+      "matches": ["https://www.pathofexile.com/trade/*"],
       "js": ["dist/confirmation.js"],
       "run_at": "document_start",
       "world": "MAIN"
