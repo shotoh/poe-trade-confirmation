@@ -1,0 +1,14 @@
+{
+  "name": "POE Trade Confirmation",
+  "description": "Skip confirmation checks when teleporting to hideout",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "content_scripts": [
+    {
+      "matches": ["https://www.pathofexile.com/trade"],
+      "js": ["confirmation.ts"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
